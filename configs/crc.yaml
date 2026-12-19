@@ -1,0 +1,11 @@
+# Conformal risk control on the stopping time (WP4).
+# Mirrored in the frozen protocol (tests/test_protocol.py).
+# epsilon and the horizon H are per reality: configs/realities/*.yaml.
+alpha: 0.1            # risk level; decided (paper appendix B)
+delta: 0.1            # Learn-then-Test failure probability
+n_calibration: 100    # fresh calibration episodes per round
+aci_gamma: 0.01       # step of the adaptive (drift) variant
+# The threshold grid: the solver-only action first, then [start, stop,
+# step] on the standardised primary score (PROTOCOL.md section 7.1).
+lambda_grid: [-3.0, 100.0, 0.01]
+n_test: 500           # test episodes per reality, read once (section 7.2)

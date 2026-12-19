@@ -1,0 +1,6 @@
+# Latent world model (encoder, latent dynamics, decoder), one entry per
+# reality. reduction 8 puts the KS latent on 32 points with 16 channels;
+# the dynamics is the only part that runs per dreamed step.
+ks:
+  arch: {latent_channels: 16, reduction: 8, width: 48, dyn_layers: 3}
+  train: {mode: unrolled, unroll: 4, steps: 3000, batch: 64, lr: 2.0e-3}

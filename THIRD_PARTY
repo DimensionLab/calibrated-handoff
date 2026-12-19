@@ -1,0 +1,19 @@
+Third-party runtime dependencies
+================================
+
+These are installed separately by the package manager; their source and
+wheels are not included in this snapshot. Refer to the installed distributions'
+metadata and license files for the terms that apply to each distribution.
+
+Exponax       MIT (Copyright 2024 Felix Koehler)
+JAX, jaxlib   Apache-2.0
+PyTorch       BSD-3-Clause
+Equinox       Apache-2.0
+NumPy         BSD-3-Clause
+SciPy         BSD-3-Clause
+PyYAML        MIT
+
+PyTorch, NumPy and SciPy wheels may bundle other code under additional
+terms. The universal lock can also select separately distributed CUDA and
+NVIDIA dependencies on some platforms. This notice does not relicense
+those components.

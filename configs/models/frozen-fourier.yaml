@@ -1,0 +1,5 @@
+# Solver-free periodic codec, frozen before KS dynamics training.
+ks:
+  arch: {field_points: 256, latent_points: 128, width: 16, modes: 48, layers: 4}
+  pretrain: {seed: 701, steps: 500, batch: 64, lr: 0.01}
+  train: {mode: one_step, unroll: 1, steps: 3000, batch: 64, lr: 2.0e-3}

@@ -1,0 +1,16 @@
+# 1D Kuramoto-Sivashinsky, conservative form (Exponax
+# KuramotoSivashinskyConservative, ETDRK2, 2/3 dealiasing).
+# These values are mirrored in the frozen protocol;
+# tests/test_protocol.py fails if the two disagree.
+domain_extent: 100.0
+num_points: 256
+dt: 0.25
+param_ranges:
+  hyperviscosity: [0.75, 1.25]   # nu in u_t + u u_x + u_xx + nu u_xxxx = 0
+ic_cutoff: 5                     # random truncated Fourier series, modes <= 5
+burn_in_steps: 2000              # 500 time units before step 0
+twin_perturbation: 1.0e-4        # white noise, relative to the field's std
+frame_stride: 4                  # solver steps per dreamed step (1.0 time unit)
+horizon: 64                      # H, in dreamed steps
+epsilon: 0.1                     # handoff tolerance on the relative L2 error
+ceiling_frames: 160              # length of the twin run, in dreamed steps

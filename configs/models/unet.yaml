@@ -1,0 +1,4 @@
+# Periodic U-Net, one entry per reality.
+ks:
+  arch: {width: 32}
+  train: {mode: one_step, unroll: 1, steps: 3000, batch: 64, lr: 2.0e-3}
